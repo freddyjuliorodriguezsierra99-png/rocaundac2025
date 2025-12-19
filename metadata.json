@@ -1,0 +1,8 @@
+
+{
+  "name": "Undac Rocas",
+  "description": "Identificador y animador de rocas para Ingeniería Geológica - UNDAC. Clasifica rocas ígneas, sedimentarias y metamórficas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
